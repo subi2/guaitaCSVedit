@@ -1,0 +1,29 @@
+{
+  "name": "guaitaCSVedit",
+  "short_name": "guaitaCSVedit",
+  "description": "Editor de fitxers CSV, TSV i altres separadors en un sol fitxer HTML, sense instal·lar res i sense enviar les dades enlloc.",
+  "lang": "ca",
+  "start_url": "./guaitaCSVedit.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1b1b1b",
+  "theme_color": "#1b1b1b",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

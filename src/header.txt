@@ -1,0 +1,28 @@
+guaitaCSVedit 0.8.0
+SPDX-License-Identifier: AGPL-3.0-only
+Copyright (c) 2026 SBS BIM Consulting, Jordi Subirós
+
+This program is free software: you can redistribute it and/or modify
+it under the terms of the GNU Affero General Public License as published
+by the Free Software Foundation, version 3 of the License.
+
+This program is distributed in the hope that it will be useful,
+but WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+GNU Affero General Public License for more details.
+
+You should have received a copy of the GNU Affero General Public License
+along with this program.  If not, see <https://www.gnu.org/licenses/>.
+
+Aquest programa és programari lliure: el podeu redistribuir i/o modificar
+d'acord amb la GNU Affero General Public License publicada per la
+Free Software Foundation, versió 3 de la llicència (AGPL-3.0-only).
+Aquest programa es distribueix SENSE CAP GARANTIA; ni tan sols la garantia
+implícita de COMERCIABILITAT o d'IDONEÏTAT PER A UN PROPÒSIT DETERMINAT.
+Text de la llicència: https://www.gnu.org/licenses/agpl-3.0.html
+El codi font i el text complet de la llicència són al fitxer LICENSE
+del repositori del projecte.
+
+Aquest fitxer inclou les fonts IBM Plex Sans i IBM Plex Mono
+Copyright © 2017 IBM Corp. with Reserved Font Name "Plex",
+sota la llicència SIL Open Font License 1.1 (text complet a continuació).

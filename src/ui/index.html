@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<!--
+{{HEADER}}
+-->
+<html lang="ca" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>guaitaCSVedit 0.8.0</title>
+<script>
+(function () {
+  var t = null;
+  try { t = localStorage.getItem('gcsv.theme'); } catch (e) {}
+  if (t !== 'dark' && t !== 'light') t = (window.matchMedia && matchMedia('(prefers-color-scheme: light)').matches) ? 'light' : 'dark';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+<script type="text/plain" id="gcsv-worker-src">
+{{WORKER_SRC}}
+</script>
+<script>
+{{CORE}}
+</script>
+<script>
+{{UI}}
+</script>
+<script>
+GCSV.app = GCSV.App.start(document.body);
+</script>
+</body>
+</html>
